@@ -1,0 +1,13 @@
+def count_adjacent_matches(text):
+    count = 0
+    if len(text) < 2:
+        return 0
+    for i in range(len(text) - 1):
+        if text[i] == text[i+1]:
+            count += 1
+                                                      
+    return count
+
+user_input = input("")
+final_count = count_adjacent_matches(user_input)
+print(final_count)
